@@ -1,0 +1,87 @@
+
+@font-face {font-family: "nectomono"; src: url("NectoMono-Regular.otf") format("opentype");}
+.archivo-expanded {
+  font-family: "Archivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body{
+    background-color:rgb(238, 101, 98);
+    padding-top: 500px;
+    text-align:center;
+    margin:0px;
+    font-family:"nectomono"
+}
+#home{
+    background: linear-gradient(rgb(159, 68, 66) 0%, rgb(81, 35, 34) 100%);
+    width:100%;
+    position:absolute;
+    top:0px;
+    display:table;
+}
+.parallax{
+    width:100%;
+    display: table-cell;
+    vertical-align: middle;
+}
+#bio{
+    padding-left:100px;
+    padding-right:100px;
+    display:relative;
+
+}
+.menuimg{
+    border-radius:50px;
+}
+.line{
+    height:6px;
+    background-color:white;
+    width:100px;
+    margin:8px auto;
+}
+.menu{
+    list-style:none;
+    position:fixed;
+    top:0%;
+    z-index:10;
+    margin-top:0px;
+    
+}
+.links{
+    float:left;
+    padding:10px;
+    cursor:pointer;
+}
+#menubar{
+    position:fixed;
+    top:0px;
+    z-index:10;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:#a42a2a;
+    width:100%;
+    height:30px;
+    padding-bottom:10px;
+}
+
+.links:active{
+    background-color:#e79595;
+}
+a{
+    text-decoration:none;
+    color:white;
+}
+a:hover{
+    color:#e6c2c2;
+}
+a:active{
+    color:#c04e4e;
+}
+.links:hover{
+    background-color:#c04e4e;
+    color:#e6c2c2;
+}
